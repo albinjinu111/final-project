@@ -1,0 +1,42 @@
+
+nav {
+  background: linear-gradient(90deg, #e63946, #ff758f); 
+  padding: 12px 40px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul img {
+  margin-right: 25px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  transition: transform 0.3s ease;
+}
+
+nav ul img:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+
+nav ul li {
+  margin: 0 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  position: relative;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
